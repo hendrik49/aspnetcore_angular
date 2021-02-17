@@ -4,9 +4,9 @@
   "scripts": {
     "ng": "ng",
     "serve": "ng serve -o",
-    "start": "ng serve -o",
-    "build": "ng build",
-    "build:w": "ng build --watch",
+    "start": "node init && ng serve -o",
+    "build": "node init && ng build",
+    "build:w": "node init && ng build --watch",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e"
